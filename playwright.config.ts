@@ -7,7 +7,7 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: ci,
   retries: 0,
-  workers: ci ? 4 : undefined,
+  workers: ci ? 2 : undefined,
   timeout: 60_000,
   expect: { timeout: 8_000 },
   reporter: [['list'], ['html', { open: 'never' }]],

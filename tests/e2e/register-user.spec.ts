@@ -1,4 +1,4 @@
-import { expect, test } from '../../src/fixtures/test.fixture';
+import { expect, test } from '@src/fixtures/test.fixture';
 
 test.describe('TC01 - Registration', () => {
   test.beforeEach('Open the homepage', async ({ homePage }) => {
@@ -30,8 +30,7 @@ test.describe('TC01 - Registration', () => {
       await expect(accountStatusPage.created).toBeVisible();
       await accountStatusPage.continueToHome();
       await homePage.expectLoaded();
-      await expect(header.loggedInUsername).toBeVisible();
-      await expect(header.loggedInUsername).toHaveText(registrationUser.name);
+      await header.expectLoggedInAs(registrationUser.name);
     });
 
     await test.step('Delete the account and return to the home page', async () => {

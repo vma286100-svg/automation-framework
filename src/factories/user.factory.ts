@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import type { User } from '../models/user.model';
+import type { User } from '@src/models/user.model';
 
 export function createUser(): User {
   return {

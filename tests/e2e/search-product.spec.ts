@@ -1,5 +1,5 @@
-import { jeansSearch } from '../../src/data/products.data';
-import { expect, test } from '../../src/fixtures/test.fixture';
+import { jeansSearch } from '@src/data/products.data';
+import { expect, test } from '@src/fixtures/test.fixture';
 
 test.beforeEach('Open the homepage', async ({ homePage }) => {
   await homePage.open();

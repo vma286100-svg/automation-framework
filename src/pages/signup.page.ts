@@ -1,5 +1,9 @@
 import { expect, type Locator, type Page } from '@playwright/test';
-import type { Address, MarketingPreferences, User } from '../models/user.model';
+import type {
+  Address,
+  MarketingPreferences,
+  User,
+} from '@src/models/user.model';
 
 export class SignupPage {
   readonly heading: Locator;

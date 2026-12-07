@@ -1,5 +1,5 @@
 import type { Locator, Page } from '@playwright/test';
-import type { Credentials } from '../models/user.model';
+import type { Credentials } from '@src/models/user.model';
 
 export class LoginPage {
   readonly signupHeading: Locator;

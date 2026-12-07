@@ -1,4 +1,4 @@
-import type { Locator, Page } from '@playwright/test';
+import { expect, type Locator, type Page } from '@playwright/test';
 
 export class Header {
   private readonly signupLink: Locator;
@@ -33,5 +33,10 @@ export class Header {
 
   async deleteAccount(): Promise<void> {
     await this.deleteLink.click();
+  }
+
+  async expectLoggedInAs(username: string): Promise<void> {
+    await expect(this.loggedInUsername).toBeVisible();
+    await expect(this.loggedInUsername).toHaveText(username);
   }
 }

@@ -1,5 +1,5 @@
 import { expect, type Locator, type Page } from '@playwright/test';
-import type { OrderLine } from '../models/order.model';
+import type { OrderLine } from '@src/models/order.model';
 
 const rupees = (amount: number) => `Rs. ${amount}`;
 

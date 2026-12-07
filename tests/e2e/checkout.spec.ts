@@ -1,6 +1,6 @@
-import { orderComment, paymentDetails } from '../../src/data/payment.data';
-import { checkoutItems } from '../../src/data/products.data';
-import { expect, test } from '../../src/fixtures/test.fixture';
+import { orderComment, paymentDetails } from '@src/data/payment.data';
+import { checkoutItems } from '@src/data/products.data';
+import { expect, test } from '@src/fixtures/test.fixture';
 
 test.describe('TC16 - Checkout', () => {
   test.beforeEach(
@@ -27,8 +27,7 @@ test.describe('TC16 - Checkout', () => {
       await header.openLogin();
       await expect(loginPage.loginHeading).toBeVisible();
       await loginPage.login(checkoutUser);
-      await expect(header.loggedInUsername).toBeVisible();
-      await expect(header.loggedInUsername).toHaveText(checkoutUser.name);
+      await header.expectLoggedInAs(checkoutUser.name);
     });
 
     await test.step('Add both products and verify the cart', async () => {

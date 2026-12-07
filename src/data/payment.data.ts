@@ -1,4 +1,4 @@
-import type { PaymentDetails } from '../models/order.model';
+import type { PaymentDetails } from '@src/models/order.model';
 
 export const paymentDetails: PaymentDetails = {
   cardholder: 'QA Shopper',

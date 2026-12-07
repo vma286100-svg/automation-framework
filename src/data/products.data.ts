@@ -1,4 +1,4 @@
-import type { OrderLine } from '../models/order.model';
+import type { OrderLine } from '@src/models/order.model';
 
 export const jeansSearch = {
   term: 'jeans',

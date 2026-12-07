@@ -2,7 +2,7 @@ import { orderComment, paymentDetails } from '@src/data/payment.data';
 import { checkoutItems } from '@src/data/products.data';
 import { expect, test } from '@src/fixtures/test.fixture';
 
-test.describe('TC16 - Checkout', () => {
+test.describe('TC16 - Place Order', () => {
   test.beforeEach(
     'Create the checkout account and open the homepage',
     async ({ accountsApi, testUser: checkoutUser, homePage }) => {
@@ -11,7 +11,7 @@ test.describe('TC16 - Checkout', () => {
     },
   );
 
-  test('Log in before checkout', async ({
+  test('Complete order placement', async ({
     homePage,
     header,
     loginPage,

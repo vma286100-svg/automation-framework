@@ -5,7 +5,7 @@ export class Header {
   private readonly productsLink: Locator;
   private readonly cartLink: Locator;
   private readonly deleteLink: Locator;
-  readonly loggedInUsername: Locator;
+  readonly loggedInStatus: Locator;
 
   constructor(page: Page) {
     const root = page.getByRole('banner');
@@ -13,10 +13,9 @@ export class Header {
     this.productsLink = root.getByRole('link', { name: 'Products' });
     this.cartLink = root.getByRole('link', { name: 'Cart' });
     this.deleteLink = root.getByRole('link', { name: 'Delete Account' });
-    this.loggedInUsername = root
+    this.loggedInStatus = root
       .getByRole('listitem')
-      .filter({ hasText: 'Logged in as' })
-      .locator('b');
+      .filter({ hasText: 'Logged in as' });
   }
 
   async openLogin(): Promise<void> {
@@ -36,7 +35,6 @@ export class Header {
   }
 
   async expectLoggedInAs(username: string): Promise<void> {
-    await expect(this.loggedInUsername).toBeVisible();
-    await expect(this.loggedInUsername).toHaveText(username);
+    await expect(this.loggedInStatus).toHaveText(`Logged in as ${username}`);
   }
 }

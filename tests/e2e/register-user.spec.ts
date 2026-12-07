@@ -36,7 +36,7 @@ test.describe('TC01 - Registration', () => {
     await test.step('Delete the account and return to the home page', async () => {
       await header.deleteAccount();
       await expect(accountStatusPage.deleted).toBeVisible();
-      await expect(header.loggedInUsername).toBeHidden();
+      await expect(header.loggedInStatus).toBeHidden();
       await accountStatusPage.continueToHome();
       await homePage.expectLoaded();
     });

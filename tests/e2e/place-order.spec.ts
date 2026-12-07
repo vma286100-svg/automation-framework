@@ -2,7 +2,7 @@ import { orderComment, paymentDetails } from '@src/data/payment.data';
 import { checkoutItems } from '@src/data/products.data';
 import { expect, test } from '@src/fixtures/test.fixture';
 
-test.describe('TC16 - Checkout', () => {
+test.describe('TC16 - Place Order', () => {
   test.beforeEach(
     'Create the checkout account and open the homepage',
     async ({ accountsApi, testUser: checkoutUser, homePage }) => {
@@ -11,7 +11,7 @@ test.describe('TC16 - Checkout', () => {
     },
   );
 
-  test('Log in before checkout', async ({
+  test('Complete order placement', async ({
     homePage,
     header,
     loginPage,
@@ -47,13 +47,7 @@ test.describe('TC16 - Checkout', () => {
       await checkoutPage.expectAddresses(checkoutUser);
       await expect(checkoutPage.reviewHeading).toBeVisible();
       await checkoutPage.orderTable.expectItems(checkoutItems);
-      const total = checkoutItems.reduce(
-        (sum, item) => sum + item.unitPrice * item.quantity,
-        0,
-      );
-      await expect(checkoutPage.orderTable.grandTotal).toHaveText(
-        `Rs. ${total}`,
-      );
+      await checkoutPage.orderTable.expectGrandTotal(checkoutItems);
       await checkoutPage.placeOrder(orderComment);
     });
 

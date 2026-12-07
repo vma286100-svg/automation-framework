@@ -1,5 +1,5 @@
 import type { Locator, Page } from '@playwright/test';
-import { OrderTable } from '../components/order-table.component';
+import { OrderTable } from '@src/components/order-table.component';
 
 export class CartPage {
   readonly orderTable: OrderTable;

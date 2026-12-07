@@ -1,5 +1,5 @@
 import type { Locator, Page } from '@playwright/test';
-import type { PaymentDetails } from '../models/order.model';
+import type { PaymentDetails } from '@src/models/order.model';
 
 export class PaymentPage {
   readonly heading: Locator;

@@ -1,4 +1,4 @@
-import { expect, test } from '../../src/fixtures/test.fixture';
+import { expect, test } from '@src/fixtures/test.fixture';
 
 test.beforeEach('Open the homepage', async ({ homePage }) => {
   await homePage.open();

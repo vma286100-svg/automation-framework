@@ -1,5 +1,5 @@
 import { expect, type APIRequestContext } from '@playwright/test';
-import type { Credentials, User } from '../models/user.model';
+import type { Credentials, User } from '@src/models/user.model';
 
 interface AccountLookupResponse {
   responseCode: number;

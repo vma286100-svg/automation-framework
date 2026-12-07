@@ -1,19 +1,19 @@
 import { test as base, type BrowserContext } from '@playwright/test';
-import { AccountsApi } from '../api/accounts.api';
-import { CartModal } from '../components/cart-modal.component';
-import { Footer } from '../components/footer.component';
-import { Header } from '../components/header.component';
-import { ProductCards } from '../components/product-card.component';
-import { createUser } from '../factories/user.factory';
-import type { User } from '../models/user.model';
-import { AccountStatusPage } from '../pages/account-status.page';
-import { CartPage } from '../pages/cart.page';
-import { CheckoutPage } from '../pages/checkout.page';
-import { HomePage } from '../pages/home.page';
-import { LoginPage } from '../pages/login.page';
-import { PaymentPage } from '../pages/payment.page';
-import { ProductsPage } from '../pages/products.page';
-import { SignupPage } from '../pages/signup.page';
+import { AccountsApi } from '@src/api/accounts.api';
+import { CartModal } from '@src/components/cart-modal.component';
+import { Footer } from '@src/components/footer.component';
+import { Header } from '@src/components/header.component';
+import { ProductCards } from '@src/components/product-card.component';
+import { createUser } from '@src/factories/user.factory';
+import type { User } from '@src/models/user.model';
+import { AccountStatusPage } from '@src/pages/account-status.page';
+import { CartPage } from '@src/pages/cart.page';
+import { CheckoutPage } from '@src/pages/checkout.page';
+import { HomePage } from '@src/pages/home.page';
+import { LoginPage } from '@src/pages/login.page';
+import { PaymentPage } from '@src/pages/payment.page';
+import { ProductsPage } from '@src/pages/products.page';
+import { SignupPage } from '@src/pages/signup.page';
 
 interface Fixtures {
   homePage: HomePage;

@@ -1,6 +1,6 @@
 import { expect, type Locator, type Page } from '@playwright/test';
-import { OrderTable } from '../components/order-table.component';
-import type { User } from '../models/user.model';
+import { OrderTable } from '@src/components/order-table.component';
+import type { User } from '@src/models/user.model';
 
 export class CheckoutPage {
   readonly addressHeading: Locator;

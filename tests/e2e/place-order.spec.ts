@@ -47,13 +47,7 @@ test.describe('TC16 - Place Order', () => {
       await checkoutPage.expectAddresses(checkoutUser);
       await expect(checkoutPage.reviewHeading).toBeVisible();
       await checkoutPage.orderTable.expectItems(checkoutItems);
-      const total = checkoutItems.reduce(
-        (sum, item) => sum + item.unitPrice * item.quantity,
-        0,
-      );
-      await expect(checkoutPage.orderTable.grandTotal).toHaveText(
-        `Rs. ${total}`,
-      );
+      await checkoutPage.orderTable.expectGrandTotal(checkoutItems);
       await checkoutPage.placeOrder(orderComment);
     });
 

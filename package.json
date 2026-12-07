@@ -1,0 +1,30 @@
+{
+  "name": "automation-exercise",
+  "version": "1.0.0",
+  "description": "Playwright UI automation for Automation Exercise",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:headed": "npm test -- --headed",
+    "test:debug": "npm test -- --debug",
+    "test:ui": "npm test -- --ui",
+    "test:cross-browser": "playwright test",
+    "report": "playwright show-report",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
+    "eslint": "10.16.0",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  },
+  "private": true,
+  "engines": {
+    "node": "^24.0.0 || ^26.0.0"
+  }
+}
